@@ -1,0 +1,59 @@
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.so
+*.pyd
+*.pyw
+*.pyz
+*.pywz
+.pytest_cache/
+.venv/
+.venvs/
+venv/
+env/
+
+# ── NekoClaw runtime data (may contain API keys, sessions, personal info) ──
+workspace/
+sessions/
+*.json
+!pyproject.toml
+!tsconfig.json
+!package.json
+!package-lock.json
+!vite.config.ts
+
+# ── Frontend ────────────────────────────────────────────────
+node_modules/
+dist/
+*.local
+
+# ── IDE & Editor ────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ──────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Build artifacts ─────────────────────────────────────────
+build/
+*.exe
+*.msi
+
+# ── Logs ────────────────────────────────────────────────────
+*.log
+logs/
+botpy.log
+
+# ── Misc ────────────────────────────────────────────────────
+.env
+.env.*
+poetry.lock
+.cursor/
+.trae/
